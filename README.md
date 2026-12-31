@@ -19,12 +19,15 @@
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0383-ransom-note) |
+| [1189-maximum-number-of-balloons](https://github.com/riteshdev79/Leetcode-Submission/tree/master/1189-maximum-number-of-balloons) |
 ## String
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0383-ransom-note) |
+| [1189-maximum-number-of-balloons](https://github.com/riteshdev79/Leetcode-Submission/tree/master/1189-maximum-number-of-balloons) |
 ## Counting
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0383-ransom-note) |
+| [1189-maximum-number-of-balloons](https://github.com/riteshdev79/Leetcode-Submission/tree/master/1189-maximum-number-of-balloons) |
 <!---LeetCode Topics End-->
