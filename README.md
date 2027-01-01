@@ -30,4 +30,12 @@
 | ------- |
 | [0383-ransom-note](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0383-ransom-note) |
 | [1189-maximum-number-of-balloons](https://github.com/riteshdev79/Leetcode-Submission/tree/master/1189-maximum-number-of-balloons) |
+## Math
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0050-powx-n) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
