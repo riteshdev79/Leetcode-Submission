@@ -6,16 +6,19 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0287-find-the-duplicate-number) |
+| [0881-boats-to-save-people](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0287-find-the-duplicate-number) |
+| [0881-boats-to-save-people](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
 |  |
 | ------- |
+| [0881-boats-to-save-people](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
@@ -56,4 +59,12 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0287-find-the-duplicate-number) |
+## Greedy
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0881-boats-to-save-people) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
