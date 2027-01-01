@@ -13,6 +13,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0287-find-the-duplicate-number) |
+| [0680-valid-palindrome-ii](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0680-valid-palindrome-ii) |
 | [0881-boats-to-save-people](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
@@ -29,6 +30,7 @@
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0383-ransom-note) |
+| [0680-valid-palindrome-ii](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0680-valid-palindrome-ii) |
 | [1189-maximum-number-of-balloons](https://github.com/riteshdev79/Leetcode-Submission/tree/master/1189-maximum-number-of-balloons) |
 ## Counting
 |  |
@@ -62,6 +64,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0680-valid-palindrome-ii](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0680-valid-palindrome-ii) |
 | [0881-boats-to-save-people](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0881-boats-to-save-people) |
 ## Timsort
 |  |
