@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0078-subsets](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0078-subsets) |
 | [0287-find-the-duplicate-number](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0287-find-the-duplicate-number) |
 | [0881-boats-to-save-people](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0977-squares-of-a-sorted-array) |
@@ -53,6 +54,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0078-subsets) |
 | [0287-find-the-duplicate-number](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
 |  |
@@ -79,6 +81,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0078-subsets) |
 ## Bracket Sequences
 |  |
 | ------- |
