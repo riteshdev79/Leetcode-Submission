@@ -29,6 +29,7 @@
 ## String
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0022-generate-parentheses) |
 | [0383-ransom-note](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0383-ransom-note) |
 | [0680-valid-palindrome-ii](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0680-valid-palindrome-ii) |
 | [1189-maximum-number-of-balloons](https://github.com/riteshdev79/Leetcode-Submission/tree/master/1189-maximum-number-of-balloons) |
@@ -70,4 +71,16 @@
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0881-boats-to-save-people) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0022-generate-parentheses) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0022-generate-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
