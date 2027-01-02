@@ -46,6 +46,7 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0050-powx-n) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/riteshdev79/Leetcode-Submission/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/riteshdev79/Leetcode-Submission/tree/master/2235-add-two-integers) |
 ## Recursion
 |  |
@@ -60,6 +61,7 @@
 | ------- |
 | [0078-subsets](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0078-subsets) |
 | [0287-find-the-duplicate-number](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0287-find-the-duplicate-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/riteshdev79/Leetcode-Submission/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Pigeonhole Principle
 |  |
 | ------- |
