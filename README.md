@@ -10,6 +10,7 @@
 | [0881-boats-to-save-people](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0977-squares-of-a-sorted-array) |
 | [1470-shuffle-the-array](https://github.com/riteshdev79/Leetcode-Submission/tree/master/1470-shuffle-the-array) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/riteshdev79/Leetcode-Submission/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Two Pointers
 |  |
 | ------- |
@@ -35,6 +36,7 @@
 | [0383-ransom-note](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0383-ransom-note) |
 | [0680-valid-palindrome-ii](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0680-valid-palindrome-ii) |
 | [1189-maximum-number-of-balloons](https://github.com/riteshdev79/Leetcode-Submission/tree/master/1189-maximum-number-of-balloons) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/riteshdev79/Leetcode-Submission/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Counting
 |  |
 | ------- |
@@ -88,4 +90,8 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0022-generate-parentheses) |
+## Simulation
+|  |
+| ------- |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/riteshdev79/Leetcode-Submission/tree/master/2011-final-value-of-variable-after-performing-operations) |
 <!---LeetCode Topics End-->
