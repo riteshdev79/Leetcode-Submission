@@ -43,6 +43,7 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/riteshdev79/Leetcode-Submission/tree/master/0050-powx-n) |
+| [2235-add-two-integers](https://github.com/riteshdev79/Leetcode-Submission/tree/master/2235-add-two-integers) |
 ## Recursion
 |  |
 | ------- |
